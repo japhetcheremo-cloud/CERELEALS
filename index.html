@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Promised Cereal Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>THE PROMISED CEREAL SHOP</h1>
+    <p>Fresh • Affordable • Quality Guaranteed</p>
+</header>
+
+<!-- PROFILE SECTION -->
+<section class="profile">
+    <div class="profile-container">
+        <img src="cs.jpeg" alt="Owner Photo">
+        <div>
+            <h2>Welcome to The Promised Cereal Shop</h2>
+            <p>We supply quality cereals at affordable prices. Order easily via WhatsApp and get served fast!</p>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+
+        <!-- Rice -->
+        <div class="card">
+            <img src="Pishori rice.png" alt="Pishori Rice">
+            <h3>Pishori Rice</h3>
+            <p>1kg @ 180/=</p>
+            <select id="Pishori_Rice"></select>
+            <button onclick="orderProduct('Pishori_Rice','Pishori Rice')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Basmati rice.avif" alt="Basmati Rice">
+            <h3>Basmati Rice</h3>
+            <p>1kg @ 160/=</p>
+            <select id="Basmati_Rice"></select>
+            <button onclick="orderProduct('Basmati_Rice','Basmati Rice')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="SUPER.jpg" alt="Super Sindano">
+            <h3>Super Sindano</h3>
+            <p>1kg @ 150/=</p>
+            <select id="Super_Sindano"></select>
+            <button onclick="orderProduct('Super_Sindano','Super Sindano')" class="btn">Shop Now</button>
+        </div>
+
+        <!-- Beans -->
+        <div class="card">
+            <img src="Yellow bean.jpeg" alt="Yellow Beans">
+            <h3>Yellow Beans</h3>
+            <p>1kg @ 180/=</p>
+            <select id="Yellow_Beans"></select>
+            <button onclick="orderProduct('Yellow_Beans','Yellow Beans')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Nyayo bean.jpeg" alt="Nyayo Beans">
+            <h3>Nyayo Beans</h3>
+            <p>1kg @ 120/=</p>
+            <select id="Nyayo_Beans"></select>
+            <button onclick="orderProduct('Nyayo_Beans','Nyayo Beans')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Wairimo.jpeg" alt="Wairimu">
+            <h3>Wairimu</h3>
+            <p>1kg @ 90/=</p>
+            <select id="Wairimu"></select>
+            <button onclick="orderProduct('Wairimu','Wairimu')" class="btn">Shop Now</button>
+        </div>
+
+        <!-- Maize -->
+        <div class="card">
+            <img src="Maize.jpg" alt="Maize">
+            <h3>Maize</h3>
+            <p>1kg @ 70/=</p>
+            <select id="Maize"></select>
+            <button onclick="orderProduct('Maize','Maize')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Muthokoi.jpeg" alt="Muthokoi">
+            <h3>Muthokoi</h3>
+            <p>1kg @ 100/=</p>
+            <select id="Muthokoi"></select>
+            <button onclick="orderProduct('Muthokoi','Muthokoi')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Popcorns.jpeg" alt="Popcorns">
+            <h3>Popcorns</h3>
+            <p>1kg @ 200/=</p>
+            <select id="Popcorns"></select>
+            <button onclick="orderProduct('Popcorns','Popcorns')" class="btn">Shop Now</button>
+        </div>
+
+        <!-- Others -->
+        <div class="card">
+            <img src="Njahi.jpeg" alt="Njahe">
+            <h3>Njahe</h3>
+            <p>1kg @ 180/=</p>
+            <select id="Njahe"></select>
+            <button onclick="orderProduct('Njahe','Njahe')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Kamande.jpeg" alt="Kamande">
+            <h3>Kamande</h3>
+            <p>1kg @ 240/=</p>
+            <select id="Kamande"></select>
+            <button onclick="orderProduct('Kamande','Kamande')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Makueni ndengu.jpeg" alt="Makueni Ndengu">
+            <h3>Makueni Ndengu</h3>
+            <p>1kg @ 160/=</p>
+            <select id="Makueni_Ndengu"></select>
+            <button onclick="orderProduct('Makueni_Ndengu','Makueni Ndengu')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Ndegu special.jpg" alt="Ndengu Special">
+            <h3>Ndengu Special</h3>
+            <p>1kg @ 140/=</p>
+            <select id="Ndengu_Special"></select>
+            <button onclick="orderProduct('Ndengu_Special','Ndengu Special')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Nylon ndengu.jpeg" alt="Ndengu Nylon">
+            <h3>Ndengu Nylon</h3>
+            <p>1kg @ 150/=</p>
+            <select id="Ndengu_Nylon"></select>
+            <button onclick="orderProduct('Ndengu_Nylon','Ndengu Nylon')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Njugu.jpeg" alt="Njugu">
+            <h3>Njugu</h3>
+            <p>1kg @ 220/=</p>
+            <select id="Njugu"></select>
+            <button onclick="orderProduct('Njugu','Njugu')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="placeholder.jpg" alt="White Kunde">
+            <h3>White Kunde</h3>
+            <p>1kg @ 120/=</p>
+            <select id="White_Kunde"></select>
+            <button onclick="orderProduct('White_Kunde','White Kunde')" class="btn">Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="Red kunde.jpeg" alt="Red Kunde">
+            <h3>Red Kunde</h3>
+            <p>1kg @ 100/=</p>
+            <select id="Red_Kunde"></select>
+            <button onclick="orderProduct('Red_Kunde','Red Kunde')" class="btn">Shop Now</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/254701554431" class="whatsapp-float" target="_blank">
+    💬
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
